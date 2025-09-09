@@ -1,0 +1,58 @@
+import type { Property } from '@/types';
+
+export const properties: Property[] = [
+  {
+    id: 1,
+    address: '123 Maple St, Springfield, IL',
+    price: 250000,
+    imageUrl: 'https://picsum.photos/600/400?random=1',
+    bedrooms: 3,
+    bathrooms: 2,
+    imageHint: 'modern house',
+  },
+  {
+    id: 2,
+    address: '456 Oak Ave, Shelbyville, IL',
+    price: 375000,
+    imageUrl: 'https://picsum.photos/600/400?random=2',
+    bedrooms: 4,
+    bathrooms: 3,
+    imageHint: 'suburban home',
+  },
+  {
+    id: 3,
+    address: '789 Pine Ln, Capital City, IL',
+    price: 1200000,
+    imageUrl: 'https://picsum.photos/600/400?random=3',
+    bedrooms: 5,
+    bathrooms: 5,
+    imageHint: 'luxury estate',
+  },
+  {
+    id: 4,
+    address: '101 Elm Ct, Ogdenville, IL',
+    price: 180000,
+    imageUrl: 'https://picsum.photos/600/400?random=4',
+    bedrooms: 2,
+    bathrooms: 1,
+    imageHint: 'cozy cottage',
+  },
+  {
+    id: 5,
+    address: '212 Birch Rd, North Haverbrook, IL',
+    price: 550000,
+    imageUrl: 'https://picsum.photos/600/400?random=5',
+    bedrooms: 4,
+    bathrooms: 2.5,
+    imageHint: 'family home',
+  },
+  {
+    id: 6,
+    address: '333 Cedar Blvd, Brockway, IL',
+    price: 780000,
+    imageUrl: 'https://picsum.photos/600/400?random=6',
+    bedrooms: 5,
+    bathrooms: 4,
+    imageHint: 'spacious villa',
+  },
+];
